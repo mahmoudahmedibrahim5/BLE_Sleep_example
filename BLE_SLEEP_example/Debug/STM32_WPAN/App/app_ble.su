@@ -6,9 +6,9 @@
 ../STM32_WPAN/App/app_ble.c:705:22:APP_BLE_Get_Server_Connection_Status	4	static
 ../STM32_WPAN/App/app_ble.c:719:13:Ble_Tl_Init	16	static
 ../STM32_WPAN/App/app_ble.c:730:13:Ble_Hci_Gap_Gatt_Init	72	static
-../STM32_WPAN/App/app_ble.c:986:13:Adv_Request	56	static
+../STM32_WPAN/App/app_ble.c:986:6:Adv_Request	56	static
 ../STM32_WPAN/App/app_ble.c:1030:16:BleGetBdAddress	32	static
-../STM32_WPAN/App/app_ble.c:1087:13:Adv_Cancel	16	static
+../STM32_WPAN/App/app_ble.c:1087:6:Adv_Cancel	16	static
 ../STM32_WPAN/App/app_ble.c:1176:6:hci_notify_asynch_evt	16	static
 ../STM32_WPAN/App/app_ble.c:1183:6:hci_cmd_resp_release	16	static
 ../STM32_WPAN/App/app_ble.c:1190:6:hci_cmd_resp_wait	16	static

@@ -241,8 +241,8 @@ static void BLE_StatusNot(HCI_TL_CmdStatus_t Status);
 static void Ble_Tl_Init(void);
 static void Ble_Hci_Gap_Gatt_Init(void);
 static const uint8_t* BleGetBdAddress(void);
-static void Adv_Request(APP_BLE_ConnStatus_t NewStatus);
-static void Adv_Cancel(void);
+//static void Adv_Request(APP_BLE_ConnStatus_t NewStatus);
+//static void Adv_Cancel(void);
 #if (L2CAP_REQUEST_NEW_CONN_PARAM != 0)
 static void BLE_SVC_L2CAP_Conn_Update(uint16_t ConnectionHandle);
 static void Connection_Interval_Update_Req(void);
@@ -396,7 +396,7 @@ void APP_BLE_Init(void)
   /**
    * Start to Advertise to be connected by a Client
    */
-  Adv_Request(APP_BLE_FAST_ADV);
+  //Adv_Request(APP_BLE_FAST_ADV);
 
   /* USER CODE BEGIN APP_BLE_Init_2 */
 
@@ -983,7 +983,7 @@ static void Ble_Hci_Gap_Gatt_Init(void)
   APP_DBG_MSG("==>> End Ble_Hci_Gap_Gatt_Init function\n\r");
 }
 
-static void Adv_Request(APP_BLE_ConnStatus_t NewStatus)
+void Adv_Request(APP_BLE_ConnStatus_t NewStatus)
 {
   tBleStatus ret = BLE_STATUS_INVALID_PARAMS;
 
@@ -1084,7 +1084,7 @@ const uint8_t* BleGetBdAddress(void)
  * SPECIFIC FUNCTIONS FOR CUSTOM
  *
  *************************************************************/
-static void Adv_Cancel(void)
+void Adv_Cancel(void)
 {
   /* USER CODE BEGIN Adv_Cancel_1 */
 

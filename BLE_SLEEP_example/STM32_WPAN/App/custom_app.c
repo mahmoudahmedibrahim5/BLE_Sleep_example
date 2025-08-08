@@ -74,6 +74,8 @@ uint8_t NotifyCharData[512];
 uint16_t Connection_Handle;
 /* USER CODE BEGIN PV */
 uint32_t counter = 1;
+uint8_t advertiseFlag = 0;
+uint8_t waitForDisconnectFlag = 0;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -84,6 +86,21 @@ static void Custom_Data_Send_Notification(void);
 /* USER CODE BEGIN PFP */
 void mainTask()
 {
+	if(waitForDisconnectFlag)
+	{
+		if(APP_BLE_Get_Server_Connection_Status() != APP_BLE_CONNECTED_SERVER)
+		{
+			Adv_Cancel();
+			waitForDisconnectFlag = 0;
+			return;
+		}
+		UTIL_SEQ_SetTask(1 << CFG_TASK_MAIN_TASK, CFG_SCH_PRIO_0);
+		return;
+	}
+	if(!advertiseFlag){
+		Adv_Request(APP_BLE_FAST_ADV);
+		advertiseFlag = 1;
+	}
 	//for(int i = 0; i < 5; i++){
 		HAL_GPIO_TogglePin(Red_GPIO_Port, Red_Pin);
 		HAL_Delay(500);
@@ -93,6 +110,7 @@ void mainTask()
 		  return;
 	}
 	else{
+		advertiseFlag = 0;
 		UpdateCharData[0] = counter++;
 		Custom_Data_Update_Char();
 		HAL_Delay(500);
@@ -100,8 +118,9 @@ void mainTask()
 		Custom_Data_Update_Char();
 		HAL_Delay(3000);
 	}
-	//HAL_PWREx_EnterSTOP2Mode(PWR_STOPENTRY_WFI);
-	//HAL_PWR_EnterSTANDBYMode();
+
+	waitForDisconnectFlag = 1;
+	UTIL_SEQ_SetTask(1 << CFG_TASK_MAIN_TASK, CFG_SCH_PRIO_0);
 }
 
 /* USER CODE END PFP */

@@ -71,7 +71,8 @@ void APP_BLE_Init(void);
 APP_BLE_ConnStatus_t APP_BLE_Get_Server_Connection_Status(void);
 
 /* USER CODE BEGIN EF */
-
+void Adv_Request(APP_BLE_ConnStatus_t NewStatus);
+void Adv_Cancel(void);
 /* USER CODE END EF */
 
 #ifdef __cplusplus

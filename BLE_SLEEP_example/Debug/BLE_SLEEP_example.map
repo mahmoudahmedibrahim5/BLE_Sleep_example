@@ -8632,7 +8632,7 @@ LOAD D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm
                 0x08000000                g_pfnVectors
                 0x0800013c                        . = ALIGN (0x4)
 
-.text           0x0800013c     0x74b0
+.text           0x0800013c     0x7504
                 0x0800013c                        . = ALIGN (0x4)
  *(.text)
  .text          0x0800013c       0x40 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
@@ -9475,272 +9475,274 @@ LOAD D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm
  .text.LL_FLASH_GetSTCompanyID
                 0x080060bc       0x18 ./STM32_WPAN/App/app_ble.o
  .text.APP_BLE_Init
-                0x080060d4       0xc0 ./STM32_WPAN/App/app_ble.o
+                0x080060d4       0xbc ./STM32_WPAN/App/app_ble.o
                 0x080060d4                APP_BLE_Init
  .text.SVCCTL_App_Notification
-                0x08006194      0x1b8 ./STM32_WPAN/App/app_ble.o
-                0x08006194                SVCCTL_App_Notification
+                0x08006190      0x1b8 ./STM32_WPAN/App/app_ble.o
+                0x08006190                SVCCTL_App_Notification
  .text.APP_BLE_Get_Server_Connection_Status
-                0x0800634c       0x18 ./STM32_WPAN/App/app_ble.o
-                0x0800634c                APP_BLE_Get_Server_Connection_Status
+                0x08006348       0x18 ./STM32_WPAN/App/app_ble.o
+                0x08006348                APP_BLE_Get_Server_Connection_Status
  .text.Ble_Tl_Init
-                0x08006364       0x2c ./STM32_WPAN/App/app_ble.o
+                0x08006360       0x2c ./STM32_WPAN/App/app_ble.o
  .text.Ble_Hci_Gap_Gatt_Init
-                0x08006390      0x168 ./STM32_WPAN/App/app_ble.o
+                0x0800638c      0x168 ./STM32_WPAN/App/app_ble.o
  .text.Adv_Request
-                0x080064f8       0x60 ./STM32_WPAN/App/app_ble.o
+                0x080064f4       0x60 ./STM32_WPAN/App/app_ble.o
+                0x080064f4                Adv_Request
  .text.BleGetBdAddress
-                0x08006558       0x88 ./STM32_WPAN/App/app_ble.o
+                0x08006554       0x88 ./STM32_WPAN/App/app_ble.o
  .text.Adv_Cancel
-                0x080065e0       0x34 ./STM32_WPAN/App/app_ble.o
+                0x080065dc       0x34 ./STM32_WPAN/App/app_ble.o
+                0x080065dc                Adv_Cancel
  .text.hci_notify_asynch_evt
-                0x08006614       0x18 ./STM32_WPAN/App/app_ble.o
-                0x08006614                hci_notify_asynch_evt
+                0x08006610       0x18 ./STM32_WPAN/App/app_ble.o
+                0x08006610                hci_notify_asynch_evt
  .text.hci_cmd_resp_release
-                0x0800662c       0x16 ./STM32_WPAN/App/app_ble.o
-                0x0800662c                hci_cmd_resp_release
+                0x08006628       0x16 ./STM32_WPAN/App/app_ble.o
+                0x08006628                hci_cmd_resp_release
  .text.hci_cmd_resp_wait
-                0x08006642       0x16 ./STM32_WPAN/App/app_ble.o
-                0x08006642                hci_cmd_resp_wait
+                0x0800663e       0x16 ./STM32_WPAN/App/app_ble.o
+                0x0800663e                hci_cmd_resp_wait
  .text.BLE_UserEvtRx
-                0x08006658       0x38 ./STM32_WPAN/App/app_ble.o
+                0x08006654       0x38 ./STM32_WPAN/App/app_ble.o
  .text.BLE_StatusNot
-                0x08006690       0x36 ./STM32_WPAN/App/app_ble.o
- *fill*         0x080066c6        0x2 
+                0x0800668c       0x36 ./STM32_WPAN/App/app_ble.o
+ *fill*         0x080066c2        0x2 
  .text.mainTask
-                0x080066c8       0x70 ./STM32_WPAN/App/custom_app.o
-                0x080066c8                mainTask
+                0x080066c4       0xc8 ./STM32_WPAN/App/custom_app.o
+                0x080066c4                mainTask
  .text.Custom_STM_App_Notification
-                0x08006738       0x38 ./STM32_WPAN/App/custom_app.o
-                0x08006738                Custom_STM_App_Notification
+                0x0800678c       0x38 ./STM32_WPAN/App/custom_app.o
+                0x0800678c                Custom_STM_App_Notification
  .text.Custom_APP_Notification
-                0x08006770       0x28 ./STM32_WPAN/App/custom_app.o
-                0x08006770                Custom_APP_Notification
+                0x080067c4       0x28 ./STM32_WPAN/App/custom_app.o
+                0x080067c4                Custom_APP_Notification
  .text.Custom_APP_Init
-                0x08006798        0xe ./STM32_WPAN/App/custom_app.o
-                0x08006798                Custom_APP_Init
- *fill*         0x080067a6        0x2 
+                0x080067ec        0xe ./STM32_WPAN/App/custom_app.o
+                0x080067ec                Custom_APP_Init
+ *fill*         0x080067fa        0x2 
  .text.Custom_Data_Update_Char
-                0x080067a8       0x2c ./STM32_WPAN/App/custom_app.o
+                0x080067fc       0x2c ./STM32_WPAN/App/custom_app.o
  .text.Custom_STM_Event_Handler
-                0x080067d4      0x12c ./STM32_WPAN/App/custom_stm.o
+                0x08006828      0x12c ./STM32_WPAN/App/custom_stm.o
  .text.SVCCTL_InitCustomSvc
-                0x08006900       0xec ./STM32_WPAN/App/custom_stm.o
-                0x08006900                SVCCTL_InitCustomSvc
+                0x08006954       0xec ./STM32_WPAN/App/custom_stm.o
+                0x08006954                SVCCTL_InitCustomSvc
  .text.Custom_STM_App_Update_Char
-                0x080069ec       0x4c ./STM32_WPAN/App/custom_stm.o
-                0x080069ec                Custom_STM_App_Update_Char
+                0x08006a40       0x4c ./STM32_WPAN/App/custom_stm.o
+                0x08006a40                Custom_STM_App_Update_Char
  .text.LL_PWR_EnableBootC2
-                0x08006a38       0x20 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006a8c       0x20 ./STM32_WPAN/Target/hw_ipcc.o
  .text.LL_C2_EXTI_EnableEvent_32_63
-                0x08006a58       0x28 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006aac       0x28 ./STM32_WPAN/Target/hw_ipcc.o
  .text.LL_EXTI_EnableRisingTrig_32_63
-                0x08006a80       0x24 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006ad4       0x24 ./STM32_WPAN/Target/hw_ipcc.o
  .text.LL_AHB3_GRP1_EnableClock
-                0x08006aa4       0x32 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006af8       0x32 ./STM32_WPAN/Target/hw_ipcc.o
  .text.LL_C2_AHB3_GRP1_EnableClock
-                0x08006ad6       0x38 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006b2a       0x38 ./STM32_WPAN/Target/hw_ipcc.o
  .text.LL_C1_IPCC_EnableIT_TXF
-                0x08006b0e       0x20 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006b62       0x20 ./STM32_WPAN/Target/hw_ipcc.o
  .text.LL_C1_IPCC_EnableIT_RXO
-                0x08006b2e       0x20 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006b82       0x20 ./STM32_WPAN/Target/hw_ipcc.o
  .text.LL_C1_IPCC_EnableTransmitChannel
-                0x08006b4e       0x26 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006ba2       0x26 ./STM32_WPAN/Target/hw_ipcc.o
  .text.LL_C1_IPCC_DisableTransmitChannel
-                0x08006b74       0x24 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006bc8       0x24 ./STM32_WPAN/Target/hw_ipcc.o
  .text.LL_C1_IPCC_EnableReceiveChannel
-                0x08006b98       0x24 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006bec       0x24 ./STM32_WPAN/Target/hw_ipcc.o
  .text.LL_C1_IPCC_ClearFlag_CHx
-                0x08006bbc       0x1c ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006c10       0x1c ./STM32_WPAN/Target/hw_ipcc.o
  .text.LL_C1_IPCC_SetFlag_CHx
-                0x08006bd8       0x1e ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006c2c       0x1e ./STM32_WPAN/Target/hw_ipcc.o
  .text.LL_C1_IPCC_IsActiveFlag_CHx
-                0x08006bf6       0x2a ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006c4a       0x2a ./STM32_WPAN/Target/hw_ipcc.o
  .text.LL_C2_IPCC_IsActiveFlag_CHx
-                0x08006c20       0x2a ./STM32_WPAN/Target/hw_ipcc.o
- *fill*         0x08006c4a        0x2 
+                0x08006c74       0x2a ./STM32_WPAN/Target/hw_ipcc.o
+ *fill*         0x08006c9e        0x2 
  .text.HW_IPCC_Rx_Handler
-                0x08006c4c       0x6c ./STM32_WPAN/Target/hw_ipcc.o
-                0x08006c4c                HW_IPCC_Rx_Handler
+                0x08006ca0       0x6c ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006ca0                HW_IPCC_Rx_Handler
  .text.HW_IPCC_Tx_Handler
-                0x08006cb8       0x6c ./STM32_WPAN/Target/hw_ipcc.o
-                0x08006cb8                HW_IPCC_Tx_Handler
+                0x08006d0c       0x6c ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006d0c                HW_IPCC_Tx_Handler
  .text.HW_IPCC_Enable
-                0x08006d24       0x28 ./STM32_WPAN/Target/hw_ipcc.o
-                0x08006d24                HW_IPCC_Enable
+                0x08006d78       0x28 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006d78                HW_IPCC_Enable
  .text.HW_IPCC_Init
-                0x08006d4c       0x2c ./STM32_WPAN/Target/hw_ipcc.o
-                0x08006d4c                HW_IPCC_Init
+                0x08006da0       0x2c ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006da0                HW_IPCC_Init
  .text.HW_IPCC_BLE_Init
-                0x08006d78       0x34 ./STM32_WPAN/Target/hw_ipcc.o
-                0x08006d78                HW_IPCC_BLE_Init
+                0x08006dcc       0x34 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006dcc                HW_IPCC_BLE_Init
  .text.HW_IPCC_BLE_SendCmd
-                0x08006dac       0x14 ./STM32_WPAN/Target/hw_ipcc.o
-                0x08006dac                HW_IPCC_BLE_SendCmd
+                0x08006e00       0x14 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006e00                HW_IPCC_BLE_SendCmd
  .text.HW_IPCC_BLE_EvtHandler
-                0x08006dc0       0x18 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006e14       0x18 ./STM32_WPAN/Target/hw_ipcc.o
  .text.HW_IPCC_BLE_AclDataEvtHandler
-                0x08006dd8       0x38 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006e2c       0x38 ./STM32_WPAN/Target/hw_ipcc.o
  .text.HW_IPCC_SYS_Init
-                0x08006e10       0x34 ./STM32_WPAN/Target/hw_ipcc.o
-                0x08006e10                HW_IPCC_SYS_Init
+                0x08006e64       0x34 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006e64                HW_IPCC_SYS_Init
  .text.HW_IPCC_SYS_SendCmd
-                0x08006e44       0x3c ./STM32_WPAN/Target/hw_ipcc.o
-                0x08006e44                HW_IPCC_SYS_SendCmd
+                0x08006e98       0x3c ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006e98                HW_IPCC_SYS_SendCmd
  .text.HW_IPCC_SYS_CmdEvtHandler
-                0x08006e80       0x38 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006ed4       0x38 ./STM32_WPAN/Target/hw_ipcc.o
  .text.HW_IPCC_SYS_EvtHandler
-                0x08006eb8       0x18 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006f0c       0x18 ./STM32_WPAN/Target/hw_ipcc.o
  .text.HW_IPCC_MM_SendFreeBuf
-                0x08006ed0       0x5c ./STM32_WPAN/Target/hw_ipcc.o
-                0x08006ed0                HW_IPCC_MM_SendFreeBuf
+                0x08006f24       0x5c ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006f24                HW_IPCC_MM_SendFreeBuf
  .text.HW_IPCC_MM_FreeBufHandler
-                0x08006f2c       0x48 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006f80       0x48 ./STM32_WPAN/Target/hw_ipcc.o
  .text.HW_IPCC_TRACES_Init
-                0x08006f74       0x34 ./STM32_WPAN/Target/hw_ipcc.o
-                0x08006f74                HW_IPCC_TRACES_Init
+                0x08006fc8       0x34 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006fc8                HW_IPCC_TRACES_Init
  .text.HW_IPCC_TRACES_EvtHandler
-                0x08006fa8       0x18 ./STM32_WPAN/Target/hw_ipcc.o
+                0x08006ffc       0x18 ./STM32_WPAN/Target/hw_ipcc.o
  .text.UTIL_LPM_Init
-                0x08006fc0       0x24 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
-                0x08006fc0                UTIL_LPM_Init
+                0x08007014       0x24 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
+                0x08007014                UTIL_LPM_Init
  .text.UTIL_LPM_SetStopMode
-                0x08006fe4       0x60 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
-                0x08006fe4                UTIL_LPM_SetStopMode
+                0x08007038       0x60 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
+                0x08007038                UTIL_LPM_SetStopMode
  .text.UTIL_LPM_SetOffMode
-                0x08007044       0x60 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
-                0x08007044                UTIL_LPM_SetOffMode
+                0x08007098       0x60 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
+                0x08007098                UTIL_LPM_SetOffMode
  .text.UTIL_LPM_EnterLowPower
-                0x080070a4       0x6c ./Utilities/lpm/tiny_lpm/stm32_lpm.o
-                0x080070a4                UTIL_LPM_EnterLowPower
+                0x080070f8       0x6c ./Utilities/lpm/tiny_lpm/stm32_lpm.o
+                0x080070f8                UTIL_LPM_EnterLowPower
  .text.UTIL_SEQ_Run
-                0x08007110      0x1f8 ./Utilities/sequencer/stm32_seq.o
-                0x08007110                UTIL_SEQ_Run
+                0x08007164      0x1f8 ./Utilities/sequencer/stm32_seq.o
+                0x08007164                UTIL_SEQ_Run
  .text.UTIL_SEQ_RegTask
-                0x08007308       0x44 ./Utilities/sequencer/stm32_seq.o
-                0x08007308                UTIL_SEQ_RegTask
+                0x0800735c       0x44 ./Utilities/sequencer/stm32_seq.o
+                0x0800735c                UTIL_SEQ_RegTask
  .text.UTIL_SEQ_SetTask
-                0x0800734c       0x58 ./Utilities/sequencer/stm32_seq.o
-                0x0800734c                UTIL_SEQ_SetTask
+                0x080073a0       0x58 ./Utilities/sequencer/stm32_seq.o
+                0x080073a0                UTIL_SEQ_SetTask
  .text.UTIL_SEQ_PauseTask
-                0x080073a4       0x40 ./Utilities/sequencer/stm32_seq.o
-                0x080073a4                UTIL_SEQ_PauseTask
+                0x080073f8       0x40 ./Utilities/sequencer/stm32_seq.o
+                0x080073f8                UTIL_SEQ_PauseTask
  .text.UTIL_SEQ_ResumeTask
-                0x080073e4       0x40 ./Utilities/sequencer/stm32_seq.o
-                0x080073e4                UTIL_SEQ_ResumeTask
+                0x08007438       0x40 ./Utilities/sequencer/stm32_seq.o
+                0x08007438                UTIL_SEQ_ResumeTask
  .text.UTIL_SEQ_SetEvt
-                0x08007424       0x40 ./Utilities/sequencer/stm32_seq.o
-                0x08007424                UTIL_SEQ_SetEvt
+                0x08007478       0x40 ./Utilities/sequencer/stm32_seq.o
+                0x08007478                UTIL_SEQ_SetEvt
  .text.UTIL_SEQ_WaitEvt
-                0x08007464       0x94 ./Utilities/sequencer/stm32_seq.o
-                0x08007464                UTIL_SEQ_WaitEvt
+                0x080074b8       0x94 ./Utilities/sequencer/stm32_seq.o
+                0x080074b8                UTIL_SEQ_WaitEvt
  .text.UTIL_SEQ_EvtIdle
-                0x080074f8       0x1c ./Utilities/sequencer/stm32_seq.o
-                0x080074f8                UTIL_SEQ_EvtIdle
+                0x0800754c       0x1c ./Utilities/sequencer/stm32_seq.o
+                0x0800754c                UTIL_SEQ_EvtIdle
  .text.UTIL_SEQ_PreIdle
-                0x08007514        0xe ./Utilities/sequencer/stm32_seq.o
-                0x08007514                UTIL_SEQ_PreIdle
+                0x08007568        0xe ./Utilities/sequencer/stm32_seq.o
+                0x08007568                UTIL_SEQ_PreIdle
  .text.UTIL_SEQ_PostIdle
-                0x08007522        0xe ./Utilities/sequencer/stm32_seq.o
-                0x08007522                UTIL_SEQ_PostIdle
+                0x08007576        0xe ./Utilities/sequencer/stm32_seq.o
+                0x08007576                UTIL_SEQ_PostIdle
  .text.SEQ_BitPosition
-                0x08007530       0x30 ./Utilities/sequencer/stm32_seq.o
-                0x08007530                SEQ_BitPosition
- .text.memset   0x08007560       0x10 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memset.o)
-                0x08007560                memset
+                0x08007584       0x30 ./Utilities/sequencer/stm32_seq.o
+                0x08007584                SEQ_BitPosition
+ .text.memset   0x080075b4       0x10 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memset.o)
+                0x080075b4                memset
  .text.__libc_init_array
-                0x08007570       0x48 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
-                0x08007570                __libc_init_array
- .text.memcpy   0x080075b8       0x1c D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
-                0x080075b8                memcpy
+                0x080075c4       0x48 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
+                0x080075c4                __libc_init_array
+ .text.memcpy   0x0800760c       0x1c D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+                0x0800760c                memcpy
  *(.glue_7)
- .glue_7        0x080075d4        0x0 linker stubs
+ .glue_7        0x08007628        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x080075d4        0x0 linker stubs
+ .glue_7t       0x08007628        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x080075d4        0x0 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .eh_frame      0x08007628        0x0 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.init)
- .init          0x080075d4        0x4 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x080075d4                _init
- .init          0x080075d8        0x8 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x08007628        0x4 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08007628                _init
+ .init          0x0800762c        0x8 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.fini)
- .fini          0x080075e0        0x4 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x080075e0                _fini
- .fini          0x080075e4        0x8 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtn.o
-                0x080075ec                        . = ALIGN (0x4)
-                0x080075ec                        _etext = .
+ .fini          0x08007634        0x4 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08007634                _fini
+ .fini          0x08007638        0x8 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x08007640                        . = ALIGN (0x4)
+                0x08007640                        _etext = .
 
-.vfp11_veneer   0x080075ec        0x0
- .vfp11_veneer  0x080075ec        0x0 linker stubs
+.vfp11_veneer   0x08007640        0x0
+ .vfp11_veneer  0x08007640        0x0 linker stubs
 
-.v4_bx          0x080075ec        0x0
- .v4_bx         0x080075ec        0x0 linker stubs
+.v4_bx          0x08007640        0x0
+ .v4_bx         0x08007640        0x0 linker stubs
 
-.iplt           0x080075ec        0x0
- .iplt          0x080075ec        0x0 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.iplt           0x08007640        0x0
+ .iplt          0x08007640        0x0 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.rodata         0x080075ec      0x280
-                0x080075ec                        . = ALIGN (0x4)
+.rodata         0x08007640      0x280
+                0x08007640                        . = ALIGN (0x4)
  *(.rodata)
- .rodata        0x080075ec       0x1b ./Core/Src/app_debug.o
- *fill*         0x08007607        0x1 
- .rodata        0x08007608       0x2c ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rcc.o
- .rodata        0x08007634       0x45 ./STM32_WPAN/App/app_ble.o
+ .rodata        0x08007640       0x1b ./Core/Src/app_debug.o
+ *fill*         0x0800765b        0x1 
+ .rodata        0x0800765c       0x2c ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rcc.o
+ .rodata        0x08007688       0x45 ./STM32_WPAN/App/app_ble.o
  *(.rodata*)
- *fill*         0x08007679        0x3 
+ *fill*         0x080076cd        0x3 
  .rodata.aGpioConfigList
-                0x0800767c      0x130 ./Core/Src/app_debug.o
+                0x080076d0      0x130 ./Core/Src/app_debug.o
  .rodata.UTIL_PowerDriver
-                0x080077ac       0x18 ./Core/Src/stm32_lpm_if.o
-                0x080077ac                UTIL_PowerDriver
+                0x08007800       0x18 ./Core/Src/stm32_lpm_if.o
+                0x08007800                UTIL_PowerDriver
  .rodata.AHBPrescTable
-                0x080077c4       0x40 ./Core/Src/system_stm32wbxx.o
-                0x080077c4                AHBPrescTable
+                0x08007818       0x40 ./Core/Src/system_stm32wbxx.o
+                0x08007818                AHBPrescTable
  .rodata.MSIRangeTable
-                0x08007804       0x40 ./Core/Src/system_stm32wbxx.o
-                0x08007804                MSIRangeTable
+                0x08007858       0x40 ./Core/Src/system_stm32wbxx.o
+                0x08007858                MSIRangeTable
  .rodata.a_MBdAddr
-                0x08007844        0x6 ./STM32_WPAN/App/app_ble.o
- *fill*         0x0800784a        0x2 
+                0x08007898        0x6 ./STM32_WPAN/App/app_ble.o
+ *fill*         0x0800789e        0x2 
  .rodata.a_BLE_CfgIrValue
-                0x0800784c       0x10 ./STM32_WPAN/App/app_ble.o
+                0x080078a0       0x10 ./STM32_WPAN/App/app_ble.o
  .rodata.a_BLE_CfgErValue
-                0x0800785c       0x10 ./STM32_WPAN/App/app_ble.o
-                0x0800786c                        . = ALIGN (0x4)
+                0x080078b0       0x10 ./STM32_WPAN/App/app_ble.o
+                0x080078c0                        . = ALIGN (0x4)
 
 .ARM.extab
  *(.ARM.extab* .gnu.linkonce.armextab.*)
 
-.ARM            0x0800786c        0x8
-                0x0800786c                        __exidx_start = .
+.ARM            0x080078c0        0x8
+                0x080078c0                        __exidx_start = .
  *(.ARM.exidx*)
- .ARM.exidx     0x0800786c        0x8 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-strlen.o)
-                0x08007874                        __exidx_end = .
+ .ARM.exidx     0x080078c0        0x8 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-strlen.o)
+                0x080078c8                        __exidx_end = .
 
-.preinit_array  0x08007874        0x0
-                0x08007874                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x080078c8        0x0
+                0x080078c8                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x08007874                        PROVIDE (__preinit_array_end = .)
+                0x080078c8                        PROVIDE (__preinit_array_end = .)
 
-.init_array     0x08007874        0x4
-                0x08007874                        PROVIDE (__init_array_start = .)
+.init_array     0x080078c8        0x4
+                0x080078c8                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x08007874        0x4 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x08007878                        PROVIDE (__init_array_end = .)
+ .init_array    0x080078c8        0x4 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x080078cc                        PROVIDE (__init_array_end = .)
 
-.fini_array     0x08007878        0x4
+.fini_array     0x080078cc        0x4
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x08007878        0x4 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .fini_array    0x080078cc        0x4 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x0800787c                        _sidata = LOADADDR (.data)
+                0x080078d0                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x0800787c        0x0
- .rel.iplt      0x0800787c        0x0 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rel.dyn        0x080078d0        0x0
+ .rel.iplt      0x080078d0        0x0 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.data           0x20000008       0x34 load address 0x0800787c
+.data           0x20000008       0x34 load address 0x080078d0
                 0x20000008                        . = ALIGN (0x4)
                 0x20000008                        _sdata = .
  *(.data)
@@ -9774,11 +9776,11 @@ LOAD D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm
                 0x2000003c                        . = ALIGN (0x4)
                 0x2000003c                        _edata = .
 
-.igot.plt       0x2000003c        0x0 load address 0x080078b0
+.igot.plt       0x2000003c        0x0 load address 0x08007904
  .igot.plt      0x2000003c        0x0 D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
 BLE_DRIVER_CONTEXT
-                0x2000003c       0x35 load address 0x080078b0
+                0x2000003c       0x35 load address 0x08007904
  BLE_DRIVER_CONTEXT
                 0x2000003c       0x21 ./Middlewares/ST/STM32_WPAN/ble/svc/Src/svc_ctl.o
                 0x2000003c                SVCCTL_EvtHandler
@@ -9789,13 +9791,13 @@ BLE_DRIVER_CONTEXT
                 0x20000070                UserEventFlow
 
 SYSTEM_DRIVER_CONTEXT
-                0x20000074       0x11 load address 0x080078e5
+                0x20000074       0x11 load address 0x08007939
  SYSTEM_DRIVER_CONTEXT
                 0x20000074       0x11 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/shci_tl.o
                 0x20000084                SHCI_TL_UserEventFlow
                 0x20000088                        . = ALIGN (0x4)
 
-.bss            0x20000088      0x4cc load address 0x080078f6
+.bss            0x20000088      0x4d0 load address 0x0800794a
                 0x20000088                        _sbss = .
                 0x20000088                        __bss_start__ = _sbss
  *(.bss)
@@ -9864,31 +9866,37 @@ SYSTEM_DRIVER_CONTEXT
  .bss.UpdateCharData
                 0x200002ac      0x200 ./STM32_WPAN/App/custom_app.o
                 0x200002ac                UpdateCharData
+ .bss.advertiseFlag
+                0x200004ac        0x1 ./STM32_WPAN/App/custom_app.o
+                0x200004ac                advertiseFlag
+ .bss.waitForDisconnectFlag
+                0x200004ad        0x1 ./STM32_WPAN/App/custom_app.o
+                0x200004ad                waitForDisconnectFlag
+ *fill*         0x200004ae        0x2 
  .bss.CustomContext
-                0x200004ac        0x4 ./STM32_WPAN/App/custom_stm.o
+                0x200004b0        0x4 ./STM32_WPAN/App/custom_stm.o
  .bss.FreeBufCb
-                0x200004b0        0x4 ./STM32_WPAN/Target/hw_ipcc.o
+                0x200004b4        0x4 ./STM32_WPAN/Target/hw_ipcc.o
  .bss.StopModeDisable
-                0x200004b4        0x4 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
- .bss.OffModeDisable
                 0x200004b8        0x4 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
- .bss.TaskSet   0x200004bc        0x4 ./Utilities/sequencer/stm32_seq.o
- .bss.EvtSet    0x200004c0        0x4 ./Utilities/sequencer/stm32_seq.o
+ .bss.OffModeDisable
+                0x200004bc        0x4 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
+ .bss.TaskSet   0x200004c0        0x4 ./Utilities/sequencer/stm32_seq.o
+ .bss.EvtSet    0x200004c4        0x4 ./Utilities/sequencer/stm32_seq.o
  .bss.EvtWaited
-                0x200004c4        0x4 ./Utilities/sequencer/stm32_seq.o
- .bss.CurrentTaskIdx
                 0x200004c8        0x4 ./Utilities/sequencer/stm32_seq.o
- .bss.TaskCb    0x200004cc       0x80 ./Utilities/sequencer/stm32_seq.o
- .bss.TaskPrio  0x2000054c        0x8 ./Utilities/sequencer/stm32_seq.o
+ .bss.CurrentTaskIdx
+                0x200004cc        0x4 ./Utilities/sequencer/stm32_seq.o
+ .bss.TaskCb    0x200004d0       0x80 ./Utilities/sequencer/stm32_seq.o
+ .bss.TaskPrio  0x20000550        0x8 ./Utilities/sequencer/stm32_seq.o
  *(COMMON)
-                0x20000554                        . = ALIGN (0x4)
-                0x20000554                        _ebss = .
-                0x20000554                        __bss_end__ = _ebss
+                0x20000558                        . = ALIGN (0x4)
+                0x20000558                        _ebss = .
+                0x20000558                        __bss_end__ = _ebss
 
 ._user_heap_stack
-                0x20000554      0x604 load address 0x080078f6
+                0x20000558      0x600 load address 0x0800794a
                 0x20000558                        . = ALIGN (0x8)
- *fill*         0x20000554        0x4 
                 [!provide]                        PROVIDE (end = .)
                 0x20000558                        PROVIDE (_end = .)
                 0x20000758                        . = (. + _Min_Heap_Size)
@@ -10008,9 +10016,9 @@ MB_MEM1         0x20030028      0x1bb
  *(MB_MEM1)
  MB_MEM1        0x20030028       0xb0 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/tl_mbox.o
  MB_MEM1        0x200300d8      0x10b ./STM32_WPAN/App/app_ble.o
-                0x080078f6                        _siMB_MEM2 = LOADADDR (.MB_MEM2)
+                0x0800794a                        _siMB_MEM2 = LOADADDR (.MB_MEM2)
 
-.MB_MEM2        0x200301e4      0x883 load address 0x080078f6
+.MB_MEM2        0x200301e4      0x883 load address 0x0800794a
                 0x200301e4                        _sMB_MEM2 = .
  *(MB_MEM2)
  MB_MEM2        0x200301e4       0x12 ./Core/Src/app_debug.o
@@ -10025,89 +10033,89 @@ LOAD D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm
 LOAD D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a
 LOAD D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard\libgcc.a
 
-.debug_info     0x00000000    0x24b49
+.debug_info     0x00000000    0x24b86
  .debug_info    0x00000000      0xb5c ./Core/Src/app_debug.o
  .debug_info    0x00000b5c     0x1bdc ./Core/Src/app_entry.o
  .debug_info    0x00002738     0x11ae ./Core/Src/hw_timerserver.o
- .debug_info    0x000038e6     0x138c ./Core/Src/main.o
- .debug_info    0x00004c72      0xc93 ./Core/Src/stm32_lpm_if.o
- .debug_info    0x00005905      0xdea ./Core/Src/stm32wbxx_hal_msp.o
- .debug_info    0x000066ef      0x534 ./Core/Src/stm32wbxx_it.o
- .debug_info    0x00006c23      0x703 ./Core/Src/system_stm32wbxx.o
- .debug_info    0x00007326       0x30 ./Core/Startup/startup_stm32wb55rgvx.o
- .debug_info    0x00007356     0x12ae ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal.o
- .debug_info    0x00008604      0xccd ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_cortex.o
- .debug_info    0x000092d1      0x6aa ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_gpio.o
- .debug_info    0x0000997b      0x3bc ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_hsem.o
- .debug_info    0x00009d37      0x7a3 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_ipcc.o
- .debug_info    0x0000a4da      0x904 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_pwr.o
- .debug_info    0x0000adde     0x105d ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_pwr_ex.o
- .debug_info    0x0000be3b     0x14d1 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rcc.o
- .debug_info    0x0000d30c     0x1c40 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rcc_ex.o
- .debug_info    0x0000ef4c      0xd28 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rtc.o
- .debug_info    0x0000fc74     0x1014 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rtc_ex.o
- .debug_info    0x00010c88     0x3836 ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_gap_aci.o
- .debug_info    0x000144be     0x30a8 ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_gatt_aci.o
- .debug_info    0x00017566      0xedd ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_hal_aci.o
- .debug_info    0x00018443     0x3e3e ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_hci_le.o
- .debug_info    0x0001c281      0x1b8 ./Middlewares/ST/STM32_WPAN/ble/core/template/osal.o
- .debug_info    0x0001c439      0x488 ./Middlewares/ST/STM32_WPAN/ble/svc/Src/svc_ctl.o
- .debug_info    0x0001c8c1     0x19fb ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/shci/shci.o
- .debug_info    0x0001e2bc      0x978 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/hci_tl.o
- .debug_info    0x0001ec34      0x1e0 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/hci_tl_if.o
- .debug_info    0x0001ee14      0x7d8 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/shci_tl.o
- .debug_info    0x0001f5ec      0x1e0 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/shci_tl_if.o
- .debug_info    0x0001f7cc      0xdaa ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/tl_mbox.o
- .debug_info    0x00020576       0xd5 ./Middlewares/ST/STM32_WPAN/utilities/otp.o
- .debug_info    0x0002064b      0x6d5 ./Middlewares/ST/STM32_WPAN/utilities/stm_list.o
- .debug_info    0x00020d20     0x1382 ./STM32_WPAN/App/app_ble.o
- .debug_info    0x000220a2      0x4f1 ./STM32_WPAN/App/custom_app.o
- .debug_info    0x00022593      0x776 ./STM32_WPAN/App/custom_stm.o
- .debug_info    0x00022d09     0x10c2 ./STM32_WPAN/Target/hw_ipcc.o
- .debug_info    0x00023dcb      0x3e0 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
- .debug_info    0x000241ab      0x99e ./Utilities/sequencer/stm32_seq.o
+ .debug_info    0x000038e6     0x138f ./Core/Src/main.o
+ .debug_info    0x00004c75      0xc93 ./Core/Src/stm32_lpm_if.o
+ .debug_info    0x00005908      0xdea ./Core/Src/stm32wbxx_hal_msp.o
+ .debug_info    0x000066f2      0x534 ./Core/Src/stm32wbxx_it.o
+ .debug_info    0x00006c26      0x703 ./Core/Src/system_stm32wbxx.o
+ .debug_info    0x00007329       0x30 ./Core/Startup/startup_stm32wb55rgvx.o
+ .debug_info    0x00007359     0x12ae ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal.o
+ .debug_info    0x00008607      0xccd ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_cortex.o
+ .debug_info    0x000092d4      0x6aa ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_gpio.o
+ .debug_info    0x0000997e      0x3bc ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_hsem.o
+ .debug_info    0x00009d3a      0x7a3 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_ipcc.o
+ .debug_info    0x0000a4dd      0x904 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_pwr.o
+ .debug_info    0x0000ade1     0x105d ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_pwr_ex.o
+ .debug_info    0x0000be3e     0x14d1 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rcc.o
+ .debug_info    0x0000d30f     0x1c40 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rcc_ex.o
+ .debug_info    0x0000ef4f      0xd28 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rtc.o
+ .debug_info    0x0000fc77     0x1014 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rtc_ex.o
+ .debug_info    0x00010c8b     0x3836 ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_gap_aci.o
+ .debug_info    0x000144c1     0x30a8 ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_gatt_aci.o
+ .debug_info    0x00017569      0xedd ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_hal_aci.o
+ .debug_info    0x00018446     0x3e3e ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_hci_le.o
+ .debug_info    0x0001c284      0x1b8 ./Middlewares/ST/STM32_WPAN/ble/core/template/osal.o
+ .debug_info    0x0001c43c      0x488 ./Middlewares/ST/STM32_WPAN/ble/svc/Src/svc_ctl.o
+ .debug_info    0x0001c8c4     0x19fb ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/shci/shci.o
+ .debug_info    0x0001e2bf      0x978 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/hci_tl.o
+ .debug_info    0x0001ec37      0x1e0 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/hci_tl_if.o
+ .debug_info    0x0001ee17      0x7d8 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/shci_tl.o
+ .debug_info    0x0001f5ef      0x1e0 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/shci_tl_if.o
+ .debug_info    0x0001f7cf      0xdaa ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/tl_mbox.o
+ .debug_info    0x00020579       0xd5 ./Middlewares/ST/STM32_WPAN/utilities/otp.o
+ .debug_info    0x0002064e      0x6d5 ./Middlewares/ST/STM32_WPAN/utilities/stm_list.o
+ .debug_info    0x00020d23     0x1382 ./STM32_WPAN/App/app_ble.o
+ .debug_info    0x000220a5      0x52b ./STM32_WPAN/App/custom_app.o
+ .debug_info    0x000225d0      0x776 ./STM32_WPAN/App/custom_stm.o
+ .debug_info    0x00022d46     0x10c2 ./STM32_WPAN/Target/hw_ipcc.o
+ .debug_info    0x00023e08      0x3e0 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
+ .debug_info    0x000241e8      0x99e ./Utilities/sequencer/stm32_seq.o
 
-.debug_abbrev   0x00000000     0x561c
+.debug_abbrev   0x00000000     0x5647
  .debug_abbrev  0x00000000      0x255 ./Core/Src/app_debug.o
  .debug_abbrev  0x00000255      0x395 ./Core/Src/app_entry.o
  .debug_abbrev  0x000005ea      0x33a ./Core/Src/hw_timerserver.o
- .debug_abbrev  0x00000924      0x2f1 ./Core/Src/main.o
- .debug_abbrev  0x00000c15      0x248 ./Core/Src/stm32_lpm_if.o
- .debug_abbrev  0x00000e5d      0x221 ./Core/Src/stm32wbxx_hal_msp.o
- .debug_abbrev  0x0000107e      0x189 ./Core/Src/stm32wbxx_it.o
- .debug_abbrev  0x00001207      0x13b ./Core/Src/system_stm32wbxx.o
- .debug_abbrev  0x00001342       0x24 ./Core/Startup/startup_stm32wb55rgvx.o
- .debug_abbrev  0x00001366      0x367 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal.o
- .debug_abbrev  0x000016cd      0x319 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_cortex.o
- .debug_abbrev  0x000019e6      0x1e5 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_gpio.o
- .debug_abbrev  0x00001bcb      0x1e4 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_hsem.o
- .debug_abbrev  0x00001daf      0x252 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_ipcc.o
- .debug_abbrev  0x00002001      0x205 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_pwr.o
- .debug_abbrev  0x00002206      0x31c ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_pwr_ex.o
- .debug_abbrev  0x00002522      0x31b ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rcc.o
- .debug_abbrev  0x0000283d      0x35a ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rcc_ex.o
- .debug_abbrev  0x00002b97      0x1f0 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rtc.o
- .debug_abbrev  0x00002d87      0x237 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rtc_ex.o
- .debug_abbrev  0x00002fbe      0x1c7 ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_gap_aci.o
- .debug_abbrev  0x00003185      0x205 ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_gatt_aci.o
- .debug_abbrev  0x0000338a      0x1de ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_hal_aci.o
- .debug_abbrev  0x00003568      0x1d1 ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_hci_le.o
- .debug_abbrev  0x00003739       0xcc ./Middlewares/ST/STM32_WPAN/ble/core/template/osal.o
- .debug_abbrev  0x00003805      0x1c5 ./Middlewares/ST/STM32_WPAN/ble/svc/Src/svc_ctl.o
- .debug_abbrev  0x000039ca      0x1d7 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/shci/shci.o
- .debug_abbrev  0x00003ba1      0x262 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/hci_tl.o
- .debug_abbrev  0x00003e03       0xce ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/hci_tl_if.o
- .debug_abbrev  0x00003ed1      0x202 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/shci_tl.o
- .debug_abbrev  0x000040d3       0xce ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/shci_tl_if.o
- .debug_abbrev  0x000041a1      0x27a ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/tl_mbox.o
- .debug_abbrev  0x0000441b       0x83 ./Middlewares/ST/STM32_WPAN/utilities/otp.o
- .debug_abbrev  0x0000449e      0x189 ./Middlewares/ST/STM32_WPAN/utilities/stm_list.o
- .debug_abbrev  0x00004627      0x34e ./STM32_WPAN/App/app_ble.o
- .debug_abbrev  0x00004975      0x200 ./STM32_WPAN/App/custom_app.o
- .debug_abbrev  0x00004b75      0x2bc ./STM32_WPAN/App/custom_stm.o
- .debug_abbrev  0x00004e31      0x385 ./STM32_WPAN/Target/hw_ipcc.o
- .debug_abbrev  0x000051b6      0x1f4 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
- .debug_abbrev  0x000053aa      0x272 ./Utilities/sequencer/stm32_seq.o
+ .debug_abbrev  0x00000924      0x308 ./Core/Src/main.o
+ .debug_abbrev  0x00000c2c      0x248 ./Core/Src/stm32_lpm_if.o
+ .debug_abbrev  0x00000e74      0x221 ./Core/Src/stm32wbxx_hal_msp.o
+ .debug_abbrev  0x00001095      0x189 ./Core/Src/stm32wbxx_it.o
+ .debug_abbrev  0x0000121e      0x13b ./Core/Src/system_stm32wbxx.o
+ .debug_abbrev  0x00001359       0x24 ./Core/Startup/startup_stm32wb55rgvx.o
+ .debug_abbrev  0x0000137d      0x367 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal.o
+ .debug_abbrev  0x000016e4      0x319 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_cortex.o
+ .debug_abbrev  0x000019fd      0x1e5 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_gpio.o
+ .debug_abbrev  0x00001be2      0x1e4 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_hsem.o
+ .debug_abbrev  0x00001dc6      0x252 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_ipcc.o
+ .debug_abbrev  0x00002018      0x205 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_pwr.o
+ .debug_abbrev  0x0000221d      0x31c ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_pwr_ex.o
+ .debug_abbrev  0x00002539      0x31b ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rcc.o
+ .debug_abbrev  0x00002854      0x35a ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rcc_ex.o
+ .debug_abbrev  0x00002bae      0x1f0 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rtc.o
+ .debug_abbrev  0x00002d9e      0x237 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rtc_ex.o
+ .debug_abbrev  0x00002fd5      0x1c7 ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_gap_aci.o
+ .debug_abbrev  0x0000319c      0x205 ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_gatt_aci.o
+ .debug_abbrev  0x000033a1      0x1de ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_hal_aci.o
+ .debug_abbrev  0x0000357f      0x1d1 ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_hci_le.o
+ .debug_abbrev  0x00003750       0xcc ./Middlewares/ST/STM32_WPAN/ble/core/template/osal.o
+ .debug_abbrev  0x0000381c      0x1c5 ./Middlewares/ST/STM32_WPAN/ble/svc/Src/svc_ctl.o
+ .debug_abbrev  0x000039e1      0x1d7 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/shci/shci.o
+ .debug_abbrev  0x00003bb8      0x262 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/hci_tl.o
+ .debug_abbrev  0x00003e1a       0xce ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/hci_tl_if.o
+ .debug_abbrev  0x00003ee8      0x202 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/shci_tl.o
+ .debug_abbrev  0x000040ea       0xce ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/shci_tl_if.o
+ .debug_abbrev  0x000041b8      0x27a ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/tl_mbox.o
+ .debug_abbrev  0x00004432       0x83 ./Middlewares/ST/STM32_WPAN/utilities/otp.o
+ .debug_abbrev  0x000044b5      0x189 ./Middlewares/ST/STM32_WPAN/utilities/stm_list.o
+ .debug_abbrev  0x0000463e      0x34e ./STM32_WPAN/App/app_ble.o
+ .debug_abbrev  0x0000498c      0x214 ./STM32_WPAN/App/custom_app.o
+ .debug_abbrev  0x00004ba0      0x2bc ./STM32_WPAN/App/custom_stm.o
+ .debug_abbrev  0x00004e5c      0x385 ./STM32_WPAN/Target/hw_ipcc.o
+ .debug_abbrev  0x000051e1      0x1f4 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
+ .debug_abbrev  0x000053d5      0x272 ./Utilities/sequencer/stm32_seq.o
 
 .debug_aranges  0x00000000     0x2370
  .debug_aranges
@@ -10192,7 +10200,7 @@ LOAD D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm
                 0x000022c8       0xa8 ./Utilities/sequencer/stm32_seq.o
 
 .debug_rnglists
-                0x00000000     0x1ad7
+                0x00000000     0x1ad8
  .debug_rnglists
                 0x00000000       0x38 ./Core/Src/app_debug.o
  .debug_rnglists
@@ -10264,15 +10272,15 @@ LOAD D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm
  .debug_rnglists
                 0x00001869       0x77 ./STM32_WPAN/App/app_ble.o
  .debug_rnglists
-                0x000018e0       0x31 ./STM32_WPAN/App/custom_app.o
+                0x000018e0       0x32 ./STM32_WPAN/App/custom_app.o
  .debug_rnglists
-                0x00001911       0x34 ./STM32_WPAN/App/custom_stm.o
+                0x00001912       0x34 ./STM32_WPAN/App/custom_stm.o
  .debug_rnglists
-                0x00001945       0xe5 ./STM32_WPAN/Target/hw_ipcc.o
+                0x00001946       0xe5 ./STM32_WPAN/Target/hw_ipcc.o
  .debug_rnglists
-                0x00001a2a       0x31 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
+                0x00001a2b       0x31 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
  .debug_rnglists
-                0x00001a5b       0x7c ./Utilities/sequencer/stm32_seq.o
+                0x00001a5c       0x7c ./Utilities/sequencer/stm32_seq.o
 
 .debug_macro    0x00000000    0x2a58d
  .debug_macro   0x00000000      0x477 ./Core/Src/app_debug.o
@@ -10432,7 +10440,7 @@ LOAD D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm
  .debug_macro   0x0002a1bd      0x3b4 ./Utilities/sequencer/stm32_seq.o
  .debug_macro   0x0002a571       0x1c ./Utilities/sequencer/stm32_seq.o
 
-.debug_line     0x00000000    0x28c24
+.debug_line     0x00000000    0x28c57
  .debug_line    0x00000000      0xec2 ./Core/Src/app_debug.o
  .debug_line    0x00000ec2     0x148c ./Core/Src/app_entry.o
  .debug_line    0x0000234e     0x1349 ./Core/Src/hw_timerserver.o
@@ -10467,55 +10475,55 @@ LOAD D:/Stm32CubeIDE/Install/STM32CubeIDE_1.10.1/STM32CubeIDE/plugins/com.st.stm
  .debug_line    0x0001f562     0x10ab ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/tl_mbox.o
  .debug_line    0x0002060d      0xcad ./Middlewares/ST/STM32_WPAN/utilities/otp.o
  .debug_line    0x000212ba     0x105d ./Middlewares/ST/STM32_WPAN/utilities/stm_list.o
- .debug_line    0x00022317     0x1453 ./STM32_WPAN/App/app_ble.o
- .debug_line    0x0002376a     0x10fa ./STM32_WPAN/App/custom_app.o
- .debug_line    0x00024864     0x1155 ./STM32_WPAN/App/custom_stm.o
- .debug_line    0x000259b9     0x12f7 ./STM32_WPAN/Target/hw_ipcc.o
- .debug_line    0x00026cb0      0xdd2 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
- .debug_line    0x00027a82     0x11a2 ./Utilities/sequencer/stm32_seq.o
+ .debug_line    0x00022317     0x1454 ./STM32_WPAN/App/app_ble.o
+ .debug_line    0x0002376b     0x112c ./STM32_WPAN/App/custom_app.o
+ .debug_line    0x00024897     0x1155 ./STM32_WPAN/App/custom_stm.o
+ .debug_line    0x000259ec     0x12f7 ./STM32_WPAN/Target/hw_ipcc.o
+ .debug_line    0x00026ce3      0xdd2 ./Utilities/lpm/tiny_lpm/stm32_lpm.o
+ .debug_line    0x00027ab5     0x11a2 ./Utilities/sequencer/stm32_seq.o
 
-.debug_str      0x00000000    0xf0096
- .debug_str     0x00000000    0xf0096 ./Core/Src/app_debug.o
+.debug_str      0x00000000    0xf00ba
+ .debug_str     0x00000000    0xf00ba ./Core/Src/app_debug.o
                               0xdaa76 (size before relaxing)
- .debug_str     0x000f0096    0xe37ce ./Core/Src/app_entry.o
- .debug_str     0x000f0096    0xd87a9 ./Core/Src/hw_timerserver.o
- .debug_str     0x000f0096    0xd8d5f ./Core/Src/main.o
- .debug_str     0x000f0096    0xd42da ./Core/Src/stm32_lpm_if.o
- .debug_str     0x000f0096    0xd868c ./Core/Src/stm32wbxx_hal_msp.o
- .debug_str     0x000f0096    0xd7f9f ./Core/Src/stm32wbxx_it.o
- .debug_str     0x000f0096    0xcedf7 ./Core/Src/system_stm32wbxx.o
- .debug_str     0x000f0096       0x82 ./Core/Startup/startup_stm32wb55rgvx.o
- .debug_str     0x000f0096    0xcfcdd ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal.o
- .debug_str     0x000f0096    0xcf495 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_cortex.o
- .debug_str     0x000f0096    0xcedd1 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_gpio.o
- .debug_str     0x000f0096    0xcecad ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_hsem.o
- .debug_str     0x000f0096    0xcef06 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_ipcc.o
- .debug_str     0x000f0096    0xcf267 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_pwr.o
- .debug_str     0x000f0096    0xcf768 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_pwr_ex.o
- .debug_str     0x000f0096    0xcfc55 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rcc.o
- .debug_str     0x000f0096    0xd007e ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rcc_ex.o
- .debug_str     0x000f0096    0xcf1ab ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rtc.o
- .debug_str     0x000f0096    0xcf4c9 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rtc_ex.o
- .debug_str     0x000f0096     0xcf4f ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_gap_aci.o
- .debug_str     0x000f0096     0xc891 ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_gatt_aci.o
- .debug_str     0x000f0096     0xbef4 ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_hal_aci.o
- .debug_str     0x000f0096     0xd70c ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_hci_le.o
- .debug_str     0x000f0096     0x6854 ./Middlewares/ST/STM32_WPAN/ble/core/template/osal.o
- .debug_str     0x000f0096    0xe02b4 ./Middlewares/ST/STM32_WPAN/ble/svc/Src/svc_ctl.o
- .debug_str     0x000f0096    0xd686f ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/shci/shci.o
- .debug_str     0x000f0096    0xdcd41 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/hci_tl.o
- .debug_str     0x000f0096     0x8c23 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/hci_tl_if.o
- .debug_str     0x000f0096     0x908c ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/shci_tl.o
- .debug_str     0x000f0096     0x8c27 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/shci_tl_if.o
- .debug_str     0x000f0096    0xd8ff6 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/tl_mbox.o
- .debug_str     0x000f0096    0xd7a89 ./Middlewares/ST/STM32_WPAN/utilities/otp.o
- .debug_str     0x000f0096    0xd7c7e ./Middlewares/ST/STM32_WPAN/utilities/stm_list.o
- .debug_str     0x000f0096    0xe3574 ./STM32_WPAN/App/app_ble.o
- .debug_str     0x000f0096    0xe05cf ./STM32_WPAN/App/custom_app.o
- .debug_str     0x000f0096    0xe084e ./STM32_WPAN/App/custom_stm.o
- .debug_str     0x000f0096    0xd8f18 ./STM32_WPAN/Target/hw_ipcc.o
- .debug_str     0x000f0096    0xd73ee ./Utilities/lpm/tiny_lpm/stm32_lpm.o
- .debug_str     0x000f0096    0xd76d0 ./Utilities/sequencer/stm32_seq.o
+ .debug_str     0x000f00ba    0xe37ce ./Core/Src/app_entry.o
+ .debug_str     0x000f00ba    0xd87a9 ./Core/Src/hw_timerserver.o
+ .debug_str     0x000f00ba    0xd8d5f ./Core/Src/main.o
+ .debug_str     0x000f00ba    0xd42da ./Core/Src/stm32_lpm_if.o
+ .debug_str     0x000f00ba    0xd868c ./Core/Src/stm32wbxx_hal_msp.o
+ .debug_str     0x000f00ba    0xd7f9f ./Core/Src/stm32wbxx_it.o
+ .debug_str     0x000f00ba    0xcedf7 ./Core/Src/system_stm32wbxx.o
+ .debug_str     0x000f00ba       0x82 ./Core/Startup/startup_stm32wb55rgvx.o
+ .debug_str     0x000f00ba    0xcfcdd ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal.o
+ .debug_str     0x000f00ba    0xcf495 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_cortex.o
+ .debug_str     0x000f00ba    0xcedd1 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_gpio.o
+ .debug_str     0x000f00ba    0xcecad ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_hsem.o
+ .debug_str     0x000f00ba    0xcef06 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_ipcc.o
+ .debug_str     0x000f00ba    0xcf267 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_pwr.o
+ .debug_str     0x000f00ba    0xcf768 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_pwr_ex.o
+ .debug_str     0x000f00ba    0xcfc55 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rcc.o
+ .debug_str     0x000f00ba    0xd007e ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rcc_ex.o
+ .debug_str     0x000f00ba    0xcf1ab ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rtc.o
+ .debug_str     0x000f00ba    0xcf4c9 ./Drivers/STM32WBxx_HAL_Driver/Src/stm32wbxx_hal_rtc_ex.o
+ .debug_str     0x000f00ba     0xcf4f ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_gap_aci.o
+ .debug_str     0x000f00ba     0xc891 ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_gatt_aci.o
+ .debug_str     0x000f00ba     0xbef4 ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_hal_aci.o
+ .debug_str     0x000f00ba     0xd70c ./Middlewares/ST/STM32_WPAN/ble/core/auto/ble_hci_le.o
+ .debug_str     0x000f00ba     0x6854 ./Middlewares/ST/STM32_WPAN/ble/core/template/osal.o
+ .debug_str     0x000f00ba    0xe02b4 ./Middlewares/ST/STM32_WPAN/ble/svc/Src/svc_ctl.o
+ .debug_str     0x000f00ba    0xd686f ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/shci/shci.o
+ .debug_str     0x000f00ba    0xdcd41 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/hci_tl.o
+ .debug_str     0x000f00ba     0x8c23 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/hci_tl_if.o
+ .debug_str     0x000f00ba     0x908c ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/shci_tl.o
+ .debug_str     0x000f00ba     0x8c27 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/shci_tl_if.o
+ .debug_str     0x000f00ba    0xd8ff6 ./Middlewares/ST/STM32_WPAN/interface/patterns/ble_thread/tl/tl_mbox.o
+ .debug_str     0x000f00ba    0xd7a89 ./Middlewares/ST/STM32_WPAN/utilities/otp.o
+ .debug_str     0x000f00ba    0xd7c7e ./Middlewares/ST/STM32_WPAN/utilities/stm_list.o
+ .debug_str     0x000f00ba    0xe3574 ./STM32_WPAN/App/app_ble.o
+ .debug_str     0x000f00ba    0xe060a ./STM32_WPAN/App/custom_app.o
+ .debug_str     0x000f00ba    0xe084e ./STM32_WPAN/App/custom_stm.o
+ .debug_str     0x000f00ba    0xd8f18 ./STM32_WPAN/Target/hw_ipcc.o
+ .debug_str     0x000f00ba    0xd73ee ./Utilities/lpm/tiny_lpm/stm32_lpm.o
+ .debug_str     0x000f00ba    0xd76d0 ./Utilities/sequencer/stm32_seq.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 ./Core/Src/app_debug.o
